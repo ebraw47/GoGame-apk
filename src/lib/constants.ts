@@ -11,6 +11,9 @@ export const SITE_DOMAIN = 'gogame-apk.net';
 /** Guide-site support only (this website) — not the game operator */
 export const SUPPORT_EMAIL = 'support@gogame-apk.net';
 
+/** Official GoGame Facebook page */
+export const FACEBOOK_URL = 'https://www.facebook.com/share/1WGh99dzr9/';
+
 /**
  * Official GoGame APK download / referral link.
  * All DownloadButton CTAs use this URL.

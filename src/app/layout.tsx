@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import DeferredStyles from "@/components/DeferredStyles";
 import ScrollToTopWrapper from "@/components/ScrollToTopWrapper";
 import WebVitalsTracker from "@/components/WebVitalsTracker";
-import { BRAND_NAME, LOGO_PATH, SITE_URL, SUPPORT_EMAIL } from "@/lib/constants";
+import { BRAND_NAME, FACEBOOK_URL, LOGO_PATH, SITE_URL, SUPPORT_EMAIL } from "@/lib/constants";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -211,6 +211,7 @@ export default function RootLayout({
                 "height": 512
               },
               "description": "GoGame is Pakistan's real-money gaming APK with slots, cards, check-in rewards, VIP tasks, and JazzCash & EasyPaisa deposits and withdrawals.",
+              "sameAs": [FACEBOOK_URL],
               "areaServed": { "@type": "Country", "name": "Pakistan", "alternateName": "PK" },
               "contactPoint": {
                 "@type": "ContactPoint",

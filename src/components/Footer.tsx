@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import DownloadButton from '@/components/DownloadButton';
-import { BRAND_NAME, FOOTER_LOGO_PATH, SITE_DOMAIN } from '@/lib/constants';
+import { BRAND_NAME, FACEBOOK_URL, FOOTER_LOGO_PATH, SITE_DOMAIN } from '@/lib/constants';
 
 export default function Footer() {
   return (
@@ -23,6 +23,18 @@ export default function Footer() {
               {BRAND_NAME} is Pakistan&apos;s real-money gaming APK for virtual casino, live games,
               sports betting, and JazzCash &amp; EasyPaisa wallets. Play responsibly (18+).
             </p>
+            <a
+              href={FACEBOOK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-sm text-gray-300 hover:text-accent transition-colors"
+              aria-label={`${BRAND_NAME} on Facebook`}
+            >
+              <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z" />
+              </svg>
+              Facebook
+            </a>
           </div>
 
           <div>

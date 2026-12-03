@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
-import { BRAND_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
+import { BRAND_NAME, FACEBOOK_URL, SITE_URL, SUPPORT_EMAIL } from '@/lib/constants';
 
 const PAGE_URL = `${SITE_URL}/contact-us`;
 const TITLE = `Contact ${BRAND_NAME} Support | Help & Questions`;
@@ -75,6 +75,7 @@ export default function Contact() {
       '@type': 'Organization',
       name: BRAND_NAME,
       url: SITE_URL,
+      sameAs: [FACEBOOK_URL],
       contactPoint: {
         '@type': 'ContactPoint',
         contactType: 'Customer Support',
@@ -155,6 +156,19 @@ export default function Contact() {
                     className="inline-flex items-center justify-center bg-accent hover:bg-accent/90 text-primary font-bold py-3 px-6 rounded-full text-base md:text-lg transition-all duration-300 shadow-lg hover:shadow-xl break-all"
                   >
                     {SUPPORT_EMAIL}
+                  </a>
+                </div>
+                <div className="text-center mt-5">
+                  <a
+                    href={FACEBOOK_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-accent hover:underline font-semibold"
+                  >
+                    <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z" />
+                    </svg>
+                    Follow on Facebook
                   </a>
                 </div>
               </div>
