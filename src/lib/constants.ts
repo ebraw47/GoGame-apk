@@ -14,6 +14,9 @@ export const SUPPORT_EMAIL = 'support@gogame-apk.net';
 /** Official GoGame Facebook page */
 export const FACEBOOK_URL = 'https://www.facebook.com/share/1WGh99dzr9/';
 
+/** Official GoGame LinkedIn profile */
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/gogame-pk-0861b1454/';
+
 /**
  * Official GoGame APK download / referral link.
  * All DownloadButton CTAs use this URL.
