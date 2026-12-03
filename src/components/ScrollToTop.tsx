@@ -5,7 +5,6 @@ import { useState, useEffect } from 'react';
 export default function ScrollToTop() {
   const [isVisible, setIsVisible] = useState(false);
 
-  // Show button when page is scrolled up to given distance
   const toggleVisibility = () => {
     if (window.pageYOffset > 300) {
       setIsVisible(true);
@@ -14,7 +13,6 @@ export default function ScrollToTop() {
     }
   };
 
-  // Set the scroll event listener
   useEffect(() => {
     window.addEventListener('scroll', toggleVisibility);
     return () => {
@@ -22,7 +20,6 @@ export default function ScrollToTop() {
     };
   }, []);
 
-  // Scroll to top smoothly
   const scrollToTop = () => {
     window.scrollTo({
       top: 0,
@@ -35,7 +32,7 @@ export default function ScrollToTop() {
       {isVisible && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 z-50 p-3 bg-gradient-to-r from-yellow-500 to-yellow-600 text-gray-900 rounded-full shadow-lg hover:shadow-2xl hover:scale-110 transition-all duration-300 group"
+          className="scroll-top-btn fixed bottom-8 right-8 z-50 flex h-12 w-12 items-center justify-center text-[#03140c] transition-all duration-300 group"
           aria-label="Scroll to top"
         >
           <svg
@@ -44,11 +41,12 @@ export default function ScrollToTop() {
             stroke="currentColor"
             viewBox="0 0 24 24"
             xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
           >
             <path
               strokeLinecap="round"
               strokeLinejoin="round"
-              strokeWidth={2}
+              strokeWidth={2.5}
               d="M5 10l7-7m0 0l7 7m-7-7v18"
             />
           </svg>
@@ -57,4 +55,3 @@ export default function ScrollToTop() {
     </>
   );
 }
-

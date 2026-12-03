@@ -166,6 +166,41 @@ section.overflow-visible {
   }
 }
 
+/* Scroll-to-top — same lime cut-corner language as download CTAs */
+.scroll-top-btn {
+  border-radius: 0;
+  clip-path: polygon(
+    8px 0,
+    100% 0,
+    100% calc(100% - 8px),
+    calc(100% - 8px) 100%,
+    0 100%,
+    0 8px
+  );
+  background: linear-gradient(180deg, #f4ff9a 0%, #e8ff6b 48%, #9ad41f 100%);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.22) inset,
+    0 10px 28px rgba(168, 230, 58, 0.22),
+    3px 3px 0 #1a3a12;
+}
+
+.scroll-top-btn:hover {
+  transform: translate(-1px, -2px);
+  filter: saturate(1.08) brightness(1.03);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.3) inset,
+    0 14px 32px rgba(168, 230, 58, 0.32),
+    4px 4px 0 #1a3a12;
+}
+
+.scroll-top-btn:active {
+  transform: translate(1px, 1px);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.2) inset,
+    0 6px 16px rgba(168, 230, 58, 0.2),
+    2px 2px 0 #1a3a12;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .download-btn,
   .download-btn::before,
